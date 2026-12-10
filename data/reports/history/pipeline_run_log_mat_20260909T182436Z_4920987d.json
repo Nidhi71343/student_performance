@@ -1,0 +1,94 @@
+{
+  "run_id": "20260909T182436Z_4920987d",
+  "subject": "mat",
+  "source_sha256": "e47f9ee225e1ee6e69b7564e6dac7123e80b8486677fe111f351964cef5dec80",
+  "pipeline_start_time": "2026-09-09T18:24:36.599076+00:00",
+  "pipeline_end_time": "2026-09-09T18:24:36.786009+00:00",
+  "pipeline_status": "SUCCESS",
+  "stages": [
+    {
+      "stage": "stage",
+      "status": "SUCCESS",
+      "result": {
+        "subject": "mat",
+        "input_rows": 395,
+        "column_count": 33,
+        "staging_file": "C:\\Users\\nidhi\\OneDrive\\Desktop\\Student performance\\data\\staging\\student-mat-staging.csv",
+        "status": "SUCCESS"
+      }
+    },
+    {
+      "stage": "validation",
+      "status": "SUCCESS",
+      "result": {
+        "validation_timestamp": "2026-09-09T18:24:36.706593+00:00",
+        "subject": "mat",
+        "input_row_count": 395,
+        "valid_row_count": 395,
+        "rejected_row_count": 0,
+        "rule_failure_counts": {
+          "required_fields_not_missing": 0,
+          "duplicate_record_detected": 0,
+          "age_within_domain": 0,
+          "Medu_within_domain": 0,
+          "Fedu_within_domain": 0,
+          "traveltime_within_domain": 0,
+          "studytime_within_domain": 0,
+          "failures_within_domain": 0,
+          "famrel_within_domain": 0,
+          "freetime_within_domain": 0,
+          "goout_within_domain": 0,
+          "Dalc_within_domain": 0,
+          "Walc_within_domain": 0,
+          "health_within_domain": 0,
+          "absences_within_domain": 0,
+          "G1_within_domain": 0,
+          "G2_within_domain": 0,
+          "G3_within_domain": 0,
+          "school_allowed_value": 0,
+          "sex_allowed_value": 0,
+          "address_allowed_value": 0,
+          "famsize_allowed_value": 0,
+          "Pstatus_allowed_value": 0,
+          "Mjob_allowed_value": 0,
+          "Fjob_allowed_value": 0,
+          "reason_allowed_value": 0,
+          "guardian_allowed_value": 0,
+          "schoolsup_allowed_value": 0,
+          "famsup_allowed_value": 0,
+          "paid_allowed_value": 0,
+          "activities_allowed_value": 0,
+          "nursery_allowed_value": 0,
+          "higher_allowed_value": 0,
+          "internet_allowed_value": 0,
+          "romantic_allowed_value": 0
+        },
+        "overall_validation_status": "PASSED"
+      }
+    },
+    {
+      "stage": "analytics",
+      "status": "SUCCESS",
+      "result": {
+        "subject": "mat",
+        "analytical_rows": 395,
+        "analytical_file": "C:\\Users\\nidhi\\OneDrive\\Desktop\\Student performance\\data\\analytical\\student-mat-analytics.csv",
+        "summary_file": "C:\\Users\\nidhi\\OneDrive\\Desktop\\Student performance\\data\\reports\\analytics_summary_mat.json",
+        "human_report": "C:\\Users\\nidhi\\OneDrive\\Desktop\\Student performance\\report\\student-performance-mat.md",
+        "status": "SUCCESS"
+      }
+    },
+    {
+      "stage": "sqlite_load",
+      "status": "SUCCESS",
+      "result": {
+        "database": "C:\\Users\\nidhi\\OneDrive\\Desktop\\Student performance\\databases\\student_performance.sqlite",
+        "table": "student_performance_mat",
+        "rows_loaded": 395,
+        "status": "SUCCESS"
+      }
+    }
+  ],
+  "errors": [],
+  "duration_seconds": 0.186
+}

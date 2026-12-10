@@ -1,0 +1,11 @@
+### Check service and available subject models
+GET http://127.0.0.1:8000/health
+
+### Request an academic-failure estimate (illustrative aggregate input, not a student record)
+POST http://127.0.0.1:8000/predict
+Content-Type: application/json
+
+< ./predict_mat.json
+
+### View metrics from actual API requests
+GET http://127.0.0.1:8000/metrics

@@ -1,0 +1,297 @@
+{
+  "model_version": "20261023T201833Z_15946fdd",
+  "task": "three_class_dropout_outcome_prediction",
+  "target_column": "Target",
+  "target_classes": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "dropout_probability_class": "Dropout",
+  "prediction_timing": "After first-semester results; all second-semester fields excluded.",
+  "feature_columns": [
+    "Marital status",
+    "Application mode",
+    "Application order",
+    "Course",
+    "Daytime/evening attendance\t",
+    "Previous qualification",
+    "Previous qualification (grade)",
+    "Nacionality",
+    "Mother's qualification",
+    "Father's qualification",
+    "Mother's occupation",
+    "Father's occupation",
+    "Admission grade",
+    "Displaced",
+    "Educational special needs",
+    "Debtor",
+    "Tuition fees up to date",
+    "Gender",
+    "Scholarship holder",
+    "Age at enrollment",
+    "International",
+    "Curricular units 1st sem (credited)",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)",
+    "Unemployment rate",
+    "Inflation rate",
+    "GDP"
+  ],
+  "excluded_columns": [
+    "Curricular units 2nd sem (approved)",
+    "Curricular units 2nd sem (credited)",
+    "Curricular units 2nd sem (enrolled)",
+    "Curricular units 2nd sem (evaluations)",
+    "Curricular units 2nd sem (grade)",
+    "Curricular units 2nd sem (without evaluations)",
+    "Target"
+  ],
+  "categorical_columns": [
+    "Marital status",
+    "Application mode",
+    "Application order",
+    "Course",
+    "Previous qualification",
+    "Nacionality",
+    "Mother's qualification",
+    "Father's qualification",
+    "Mother's occupation",
+    "Father's occupation",
+    "Displaced",
+    "Educational special needs",
+    "Debtor",
+    "Tuition fees up to date",
+    "Gender",
+    "Scholarship holder",
+    "International"
+  ],
+  "numeric_columns": [
+    "Daytime/evening attendance\t",
+    "Previous qualification (grade)",
+    "Admission grade",
+    "Age at enrollment",
+    "Curricular units 1st sem (credited)",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)",
+    "Unemployment rate",
+    "Inflation rate",
+    "GDP"
+  ],
+  "selected_model": "logistic_regression",
+  "selection_metric": "validation macro F1",
+  "validation_metrics_by_model": {
+    "logistic_regression": {
+      "accuracy": 0.727683615819209,
+      "macro_precision": 0.687517130466924,
+      "macro_recall": 0.6950881322158932,
+      "macro_f1": 0.6872530610235529,
+      "confusion_matrix": [
+        [
+          208,
+          47,
+          29
+        ],
+        [
+          30,
+          91,
+          38
+        ],
+        [
+          24,
+          73,
+          345
+        ]
+      ],
+      "classification_report": {
+        "Dropout": {
+          "precision": 0.7938931297709924,
+          "recall": 0.7323943661971831,
+          "f1-score": 0.7619047619047619,
+          "support": 284.0
+        },
+        "Enrolled": {
+          "precision": 0.4312796208530806,
+          "recall": 0.5723270440251572,
+          "f1-score": 0.4918918918918919,
+          "support": 159.0
+        },
+        "Graduate": {
+          "precision": 0.837378640776699,
+          "recall": 0.7805429864253394,
+          "f1-score": 0.8079625292740047,
+          "support": 442.0
+        },
+        "accuracy": 0.727683615819209,
+        "macro avg": {
+          "precision": 0.687517130466924,
+          "recall": 0.6950881322158932,
+          "f1-score": 0.6872530610235529,
+          "support": 885.0
+        },
+        "weighted avg": {
+          "precision": 0.7504638054168391,
+          "recall": 0.727683615819209,
+          "f1-score": 0.736396837436015,
+          "support": 885.0
+        }
+      },
+      "class_counts": {
+        "Dropout": 284,
+        "Enrolled": 159,
+        "Graduate": 442
+      }
+    },
+    "random_forest": {
+      "accuracy": 0.7548022598870057,
+      "macro_precision": 0.704445306384882,
+      "macro_recall": 0.6438933934674193,
+      "macro_f1": 0.6475101258498481,
+      "confusion_matrix": [
+        [
+          222,
+          11,
+          51
+        ],
+        [
+          36,
+          35,
+          88
+        ],
+        [
+          13,
+          18,
+          411
+        ]
+      ],
+      "classification_report": {
+        "Dropout": {
+          "precision": 0.8191881918819188,
+          "recall": 0.7816901408450704,
+          "f1-score": 0.8,
+          "support": 284.0
+        },
+        "Enrolled": {
+          "precision": 0.546875,
+          "recall": 0.22012578616352202,
+          "f1-score": 0.31390134529147984,
+          "support": 159.0
+        },
+        "Graduate": {
+          "precision": 0.7472727272727273,
+          "recall": 0.9298642533936652,
+          "f1-score": 0.8286290322580645,
+          "support": 442.0
+        },
+        "accuracy": 0.7548022598870057,
+        "macro avg": {
+          "precision": 0.704445306384882,
+          "recall": 0.6438933934674193,
+          "f1-score": 0.6475101258498481,
+          "support": 885.0
+        },
+        "weighted avg": {
+          "precision": 0.7343470248011417,
+          "recall": 0.7548022598870057,
+          "f1-score": 0.7269653628919885,
+          "support": 885.0
+        }
+      },
+      "class_counts": {
+        "Dropout": 284,
+        "Enrolled": 159,
+        "Graduate": 442
+      }
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.6983050847457627,
+    "macro_precision": 0.6643267989250973,
+    "macro_recall": 0.6665022959789338,
+    "macro_f1": 0.6581334608519288,
+    "confusion_matrix": [
+      [
+        193,
+        64,
+        27
+      ],
+      [
+        28,
+        89,
+        42
+      ],
+      [
+        26,
+        80,
+        336
+      ]
+    ],
+    "classification_report": {
+      "Dropout": {
+        "precision": 0.7813765182186235,
+        "recall": 0.6795774647887324,
+        "f1-score": 0.7269303201506592,
+        "support": 284.0
+      },
+      "Enrolled": {
+        "precision": 0.38197424892703863,
+        "recall": 0.559748427672956,
+        "f1-score": 0.45408163265306123,
+        "support": 159.0
+      },
+      "Graduate": {
+        "precision": 0.8296296296296296,
+        "recall": 0.7601809954751131,
+        "f1-score": 0.7933884297520661,
+        "support": 442.0
+      },
+      "accuracy": 0.6983050847457627,
+      "macro avg": {
+        "precision": 0.6643267989250973,
+        "recall": 0.6665022959789338,
+        "f1-score": 0.6581334608519288,
+        "support": 885.0
+      },
+      "weighted avg": {
+        "precision": 0.7337187944065362,
+        "recall": 0.6983050847457627,
+        "f1-score": 0.7111015553277256,
+        "support": 885.0
+      }
+    },
+    "class_counts": {
+      "Dropout": 284,
+      "Enrolled": 159,
+      "Graduate": 442
+    }
+  },
+  "split_ratios": {
+    "train": 0.6,
+    "validation": 0.2,
+    "test": 0.2
+  },
+  "random_seed": 42,
+  "row_counts": {
+    "input": 4424,
+    "dropped_missing_target": 0,
+    "dropped_duplicates": 0,
+    "used": 4424
+  },
+  "class_counts": {
+    "Dropout": 1421,
+    "Enrolled": 794,
+    "Graduate": 2209
+  },
+  "source_sha256": "3ef126de5cefff26eb11fbb4237f1a1401cb64b488e2f1d598c23cedeb4c45ae",
+  "model_sha256": "17b414c3eb043ff01f39024ec701a0f0416299f57e5c4c82befd16334d4308a9",
+  "trained_at_utc": "2026-10-23T20:18:33.525423+00:00",
+  "python_version": "3.10.10",
+  "pandas_version": "2.3.3",
+  "numpy_version": "2.2.6"
+}

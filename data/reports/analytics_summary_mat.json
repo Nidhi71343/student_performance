@@ -1,0 +1,20 @@
+{
+  "subject": "mat",
+  "generated_at": "2026-11-17T09:18:16.741757+00:00",
+  "row_count": 395,
+  "average_grade": 10.679,
+  "average_final_grade": 10.415,
+  "average_absences": 5.709,
+  "performance_category_counts": {
+    "Low": 130,
+    "Average": 165,
+    "Good": 76,
+    "Excellent": 24
+  },
+  "absence_category_counts": {
+    "Moderate": 80,
+    "Low": 249,
+    "High": 51,
+    "Very High": 15
+  }
+}

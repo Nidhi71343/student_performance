@@ -1,0 +1,13 @@
+.git/
+.venv/
+__pycache__/
+.pytest_cache/
+**/__pycache__/
+**/*.pyc
+data/
+databases/*.sqlite
+ml/mlruns/
+monitoring/reports/
+monitoring/*.jsonl
+tests/
+report/

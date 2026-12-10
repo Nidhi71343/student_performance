@@ -1,0 +1,539 @@
+{
+  "model_version": "20261023T185808Z_8d66fa09",
+  "subject": "mat",
+  "target": "academic_failure = (G3 < 10)",
+  "target_description": "Final-grade academic failure indicator; not dropout risk.",
+  "prediction_timing": "Intended for an intervention point; source has no dated snapshots to verify predictor availability at that time.",
+  "excluded_leakage_columns": [
+    "G1",
+    "G2",
+    "G3",
+    "average_grade",
+    "performance_category"
+  ],
+  "feature_columns": [
+    "school",
+    "sex",
+    "age",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Medu",
+    "Fedu",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "traveltime",
+    "studytime",
+    "failures",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health",
+    "absences"
+  ],
+  "feature_baseline": {
+    "school": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "GP": 0.8776371308016878,
+        "MS": 0.12236286919831224
+      }
+    },
+    "sex": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "F": 0.540084388185654,
+        "M": 0.459915611814346
+      }
+    },
+    "age": {
+      "dtype": "int64",
+      "numeric_bin_edges": [
+        14.0,
+        15.0,
+        16.0,
+        17.0,
+        18.0,
+        21.0
+      ],
+      "numeric_bin_proportions": [
+        0.0,
+        0.21940928270042195,
+        0.26582278481012656,
+        0.23628691983122363,
+        0.27848101265822783
+      ],
+      "category_proportions": null
+    },
+    "address": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "U": 0.7848101265822784,
+        "R": 0.21518987341772153
+      }
+    },
+    "famsize": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "GT3": 0.6919831223628692,
+        "LE3": 0.3080168776371308
+      }
+    },
+    "Pstatus": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "T": 0.9113924050632911,
+        "A": 0.08860759493670886
+      }
+    },
+    "Medu": {
+      "dtype": "int64",
+      "numeric_bin_edges": [
+        -1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "numeric_bin_proportions": [
+        0.16033755274261605,
+        0.26582278481012656,
+        0.2616033755274262,
+        0.31223628691983124
+      ],
+      "category_proportions": null
+    },
+    "Fedu": {
+      "dtype": "int64",
+      "numeric_bin_edges": [
+        -1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "numeric_bin_proportions": [
+        0.1940928270042194,
+        0.29957805907172996,
+        0.24472573839662448,
+        0.2616033755274262
+      ],
+      "category_proportions": null
+    },
+    "Mjob": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "other": 0.3291139240506329,
+        "services": 0.270042194092827,
+        "at_home": 0.16033755274261605,
+        "teacher": 0.1518987341772152,
+        "health": 0.08860759493670886
+      }
+    },
+    "Fjob": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "other": 0.540084388185654,
+        "services": 0.29535864978902954,
+        "health": 0.05907172995780591,
+        "teacher": 0.05907172995780591,
+        "at_home": 0.046413502109704644
+      }
+    },
+    "reason": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "course": 0.35443037974683544,
+        "home": 0.28270042194092826,
+        "reputation": 0.270042194092827,
+        "other": 0.09282700421940929
+      }
+    },
+    "guardian": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "mother": 0.7172995780590717,
+        "father": 0.21940928270042195,
+        "other": 0.06329113924050633
+      }
+    },
+    "traveltime": {
+      "dtype": "int64",
+      "numeric_bin_edges": [
+        0.0,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "numeric_bin_proportions": [
+        0.0,
+        0.6666666666666666,
+        0.3333333333333333
+      ],
+      "category_proportions": null
+    },
+    "studytime": {
+      "dtype": "int64",
+      "numeric_bin_edges": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        5.0
+      ],
+      "numeric_bin_proportions": [
+        0.0,
+        0.25738396624472576,
+        0.5189873417721519,
+        0.22362869198312235
+      ],
+      "category_proportions": null
+    },
+    "failures": {
+      "dtype": "int64",
+      "numeric_bin_edges": [
+        -1.0,
+        0.0,
+        4.0
+      ],
+      "numeric_bin_proportions": [
+        0.0,
+        1.0
+      ],
+      "category_proportions": null
+    },
+    "schoolsup": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "no": 0.869198312236287,
+        "yes": 0.1308016877637131
+      }
+    },
+    "famsup": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "yes": 0.6413502109704642,
+        "no": 0.35864978902953587
+      }
+    },
+    "paid": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "no": 0.510548523206751,
+        "yes": 0.48945147679324896
+      }
+    },
+    "activities": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "yes": 0.5232067510548524,
+        "no": 0.4767932489451477
+      }
+    },
+    "nursery": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "yes": 0.810126582278481,
+        "no": 0.189873417721519
+      }
+    },
+    "higher": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "yes": 0.9535864978902954,
+        "no": 0.046413502109704644
+      }
+    },
+    "internet": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "yes": 0.8354430379746836,
+        "no": 0.16455696202531644
+      }
+    },
+    "romantic": {
+      "dtype": "object",
+      "numeric_bin_edges": null,
+      "numeric_bin_proportions": null,
+      "category_proportions": {
+        "no": 0.6962025316455697,
+        "yes": 0.3037974683544304
+      }
+    },
+    "famrel": {
+      "dtype": "int64",
+      "numeric_bin_edges": [
+        0.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0
+      ],
+      "numeric_bin_proportions": [
+        0.0759493670886076,
+        0.16455696202531644,
+        0.4641350210970464,
+        0.29535864978902954
+      ],
+      "category_proportions": null
+    },
+    "freetime": {
+      "dtype": "int64",
+      "numeric_bin_edges": [
+        0.0,
+        2.0,
+        3.0,
+        4.0,
+        6.0
+      ],
+      "numeric_bin_proportions": [
+        0.046413502109704644,
+        0.16455696202531644,
+        0.4008438818565401,
+        0.3881856540084388
+      ],
+      "category_proportions": null
+    },
+    "goout": {
+      "dtype": "int64",
+      "numeric_bin_edges": [
+        0.0,
+        2.0,
+        3.0,
+        4.0,
+        6.0
+      ],
+      "numeric_bin_proportions": [
+        0.06329113924050633,
+        0.270042194092827,
+        0.33755274261603374,
+        0.3291139240506329
+      ],
+      "category_proportions": null
+    },
+    "Dalc": {
+      "dtype": "int64",
+      "numeric_bin_edges": [
+        0.0,
+        1.0,
+        2.0,
+        6.0
+      ],
+      "numeric_bin_proportions": [
+        0.0,
+        0.7046413502109705,
+        0.29535864978902954
+      ],
+      "category_proportions": null
+    },
+    "Walc": {
+      "dtype": "int64",
+      "numeric_bin_edges": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        6.0
+      ],
+      "numeric_bin_proportions": [
+        0.0,
+        0.3924050632911392,
+        0.22784810126582278,
+        0.379746835443038
+      ],
+      "category_proportions": null
+    },
+    "health": {
+      "dtype": "int64",
+      "numeric_bin_edges": [
+        0.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0
+      ],
+      "numeric_bin_proportions": [
+        0.13924050632911392,
+        0.09282700421940929,
+        0.24472573839662448,
+        0.16033755274261605,
+        0.3628691983122363
+      ],
+      "category_proportions": null
+    },
+    "absences": {
+      "dtype": "int64",
+      "numeric_bin_edges": [
+        -1.0,
+        0.0,
+        2.0,
+        4.0,
+        10.0,
+        76.0
+      ],
+      "numeric_bin_proportions": [
+        0.0,
+        0.31645569620253167,
+        0.19831223628691982,
+        0.26582278481012656,
+        0.21940928270042195
+      ],
+      "category_proportions": null
+    }
+  },
+  "numeric_columns": [
+    "age",
+    "Medu",
+    "Fedu",
+    "traveltime",
+    "studytime",
+    "failures",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health",
+    "absences"
+  ],
+  "categorical_columns": [
+    "school",
+    "sex",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic"
+  ],
+  "selected_model": "logistic_regression",
+  "selection_metric": "validation F1 for academic_failure class 1",
+  "validation_metrics_by_model": {
+    "logistic_regression": {
+      "accuracy": 0.6582278481012658,
+      "precision": 0.4864864864864865,
+      "recall": 0.6923076923076923,
+      "f1": 0.5714285714285714,
+      "roc_auc": 0.7227866473149491,
+      "confusion_matrix": [
+        [
+          34,
+          19
+        ],
+        [
+          8,
+          18
+        ]
+      ],
+      "class_counts": {
+        "0": 53,
+        "1": 26
+      }
+    },
+    "random_forest": {
+      "accuracy": 0.7341772151898734,
+      "precision": 0.7777777777777778,
+      "recall": 0.2692307692307692,
+      "f1": 0.4,
+      "roc_auc": 0.7387518142235123,
+      "confusion_matrix": [
+        [
+          51,
+          2
+        ],
+        [
+          19,
+          7
+        ]
+      ],
+      "class_counts": {
+        "0": 53,
+        "1": 26
+      }
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.6962025316455697,
+    "precision": 0.5294117647058824,
+    "recall": 0.6923076923076923,
+    "f1": 0.6,
+    "roc_auc": 0.7271407837445574,
+    "confusion_matrix": [
+      [
+        37,
+        16
+      ],
+      [
+        8,
+        18
+      ]
+    ],
+    "class_counts": {
+      "0": 53,
+      "1": 26
+    }
+  },
+  "split_sizes": {
+    "train": 237,
+    "validation": 79,
+    "test": 79
+  },
+  "source_file": "C:\\Users\\nidhi\\OneDrive\\Desktop\\Student performance\\data\\cleaned\\student-mat-cleaned.csv",
+  "source_sha256": "235f58adaf87f909b6d9b423cdb48cc9b3d392e47b1ac7fd592d9a39fde3cc7d",
+  "trained_at_utc": "2026-10-23T18:58:08.269513+00:00",
+  "sklearn_version": "1.7.2"
+}

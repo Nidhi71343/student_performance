@@ -1,0 +1,13 @@
+FROM python:3.10-slim
+
+WORKDIR /app
+COPY requirements-api.txt .
+RUN pip install --no-cache-dir -r requirements-api.txt
+COPY api/ /app/api/
+COPY scripts/start_api.py /app/scripts/start_api.py
+COPY ml/artifacts/ /app/ml/artifacts/
+COPY ml/dropout_artifacts/ /app/ml/dropout_artifacts/
+RUN mkdir -p /app/monitoring
+
+EXPOSE 8000
+CMD ["python", "-m", "scripts.start_api", "--host", "0.0.0.0", "--port", "8000"]

@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+databases/*.sqlite
+ml/artifacts/
+ml/dropout_artifacts/
+ml/mlruns/
+monitoring/reports/
+monitoring/*.jsonl

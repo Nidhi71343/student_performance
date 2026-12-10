@@ -1,0 +1,20 @@
+{
+  "subject": "por",
+  "generated_at": "2026-11-17T09:18:17.706397+00:00",
+  "row_count": 649,
+  "average_grade": 11.625,
+  "average_final_grade": 11.906,
+  "average_absences": 3.659,
+  "performance_category_counts": {
+    "Average": 355,
+    "Good": 148,
+    "Excellent": 46,
+    "Low": 100
+  },
+  "absence_category_counts": {
+    "Low": 478,
+    "Moderate": 122,
+    "High": 41,
+    "Very High": 8
+  }
+}

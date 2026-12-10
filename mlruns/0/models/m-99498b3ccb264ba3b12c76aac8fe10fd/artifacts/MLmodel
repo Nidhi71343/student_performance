@@ -1,0 +1,60 @@
+artifact_path: file:///C:/Users/nidhi/OneDrive/Desktop/Student performance/mlruns/0/models/m-99498b3ccb264ba3b12c76aac8fe10fd/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.10.10
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.7.2
+    skops_trusted_types:
+    - numpy.dtype
+    - sklearn.tree._tree.Tree
+is_signature_from_type_hint: false
+mlflow_version: 3.17.2
+model_id: m-99498b3ccb264ba3b12c76aac8fe10fd
+model_size_bytes: 8340491
+model_uuid: m-99498b3ccb264ba3b12c76aac8fe10fd
+prompts: null
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "string", "name": "Marital status", "required": true}, {"type":
+    "string", "name": "Application mode", "required": true}, {"type": "string", "name":
+    "Application order", "required": true}, {"type": "string", "name": "Course", "required":
+    true}, {"type": "long", "name": "Daytime/evening attendance\t", "required": true},
+    {"type": "string", "name": "Previous qualification", "required": true}, {"type":
+    "double", "name": "Previous qualification (grade)", "required": true}, {"type":
+    "string", "name": "Nacionality", "required": true}, {"type": "string", "name":
+    "Mother''s qualification", "required": true}, {"type": "string", "name": "Father''s
+    qualification", "required": true}, {"type": "string", "name": "Mother''s occupation",
+    "required": true}, {"type": "string", "name": "Father''s occupation", "required":
+    true}, {"type": "double", "name": "Admission grade", "required": true}, {"type":
+    "string", "name": "Displaced", "required": true}, {"type": "string", "name": "Educational
+    special needs", "required": true}, {"type": "string", "name": "Debtor", "required":
+    true}, {"type": "string", "name": "Tuition fees up to date", "required": true},
+    {"type": "string", "name": "Gender", "required": true}, {"type": "string", "name":
+    "Scholarship holder", "required": true}, {"type": "long", "name": "Age at enrollment",
+    "required": true}, {"type": "string", "name": "International", "required": true},
+    {"type": "long", "name": "Curricular units 1st sem (credited)", "required": true},
+    {"type": "long", "name": "Curricular units 1st sem (enrolled)", "required": true},
+    {"type": "long", "name": "Curricular units 1st sem (evaluations)", "required":
+    true}, {"type": "long", "name": "Curricular units 1st sem (approved)", "required":
+    true}, {"type": "double", "name": "Curricular units 1st sem (grade)", "required":
+    true}, {"type": "long", "name": "Curricular units 1st sem (without evaluations)",
+    "required": true}, {"type": "double", "name": "Unemployment rate", "required":
+    true}, {"type": "double", "name": "Inflation rate", "required": true}, {"type":
+    "double", "name": "GDP", "required": true}]'
+  outputs: '[{"type": "string", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-10-23 20:41:44.654154'
